@@ -23,9 +23,7 @@ export default function Home() {
 
   let numberOfTodos = todos.length;
 
-  const deleteAll = () => {
-    const setText = [];
-  };
+  const deleteAll = () => {};
 
   const checklist = (id) => {};
 
