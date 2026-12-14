@@ -7,6 +7,7 @@ export default function Home() {
   const [text, setText] = useState("");
 
   const todoAjillah = () => {
+     if (text.trim() === "") return;
     setTodos([
       {
         id: todos.length + 1,
@@ -23,9 +24,15 @@ export default function Home() {
 
   let numberOfTodos = todos.length;
 
-  const deleteAll = () => {};
+  const deleteAll = () => { setTodos([]);};
 
-  const checklist = (id) => {};
+const checklist = (id) => {
+  setTodos(
+    todos.map((todo) =>
+      todo.id === id ? { ...todo, isDone: !todo.isDone } : todo
+    )
+  );
+};
 
   return (
     <div className="">
